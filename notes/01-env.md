@@ -24,6 +24,4 @@ Rocky Linux 9.9 Minimal（VMware 虚拟机，用户 ops），2026-12-28。
 ## 踩坑
 - Minimal 没装 vim：`sudo dnf install -y vim-enhanced`
 - 输密码不回显是正常设计
-- 2G 内存装图形安装器会异常退出，加到 4G 才稳
 - 危险操作前先拍快照
-
